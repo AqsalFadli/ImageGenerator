@@ -1,0 +1,5 @@
+{
+  "name": "UPEL LABS - AI Image Studio",
+  "description": "A dark, elegant image editing studio powered by Gemini 2.5 Flash Image, allowing users to transform images with simple text commands.",
+  "requestFramePermissions": []
+}
